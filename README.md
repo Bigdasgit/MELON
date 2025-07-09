@@ -1,6 +1,6 @@
 # MELON: Learning Multi-Aspect Modality Preferences for Accurate Multimedia Recommendation
 
-This repository provides the official PyTorch implementation of LETTER, as introduced in the following paper:
+This repository provides the official PyTorch implementation of MELON, as introduced in the following paper:
 
 > MELON: Learning Multi-Aspect Modality Preferences for Accurate Multimedia Recommendation  
 > Dongho Jeong, Taeri Kim, Donghyun Cho and Sang-Wook Kim  
